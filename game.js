@@ -765,7 +765,7 @@ function showMainMenu() {
   agents = []; monitors = []; messages = []; captureRings = []; catchGrains = [];
   drawField(); drawAgents(); drawCaptureEffects(0);
   setBoardStatus("");
-  setCard("mainmenu", "White Circle Game");
+  setCard("mainmenu", "Rogue Watch");
   wash.style.opacity = 0;
   overlay.hidden = false;
   $("start-game").focus({preventScroll:true});
